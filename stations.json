@@ -1,0 +1,142 @@
+{
+  "stations": [
+    {
+      "id": "flash-fm",
+      "name": "Flash FM",
+      "icon": "assets/icons/flash-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "cocoteo-fm",
+      "name": "Cocoteo FM",
+      "icon": "assets/icons/cocoteo-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "dirty-south-classics",
+      "name": "Dirty South Classics",
+      "icon": "assets/icons/dirty-south-classics.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "back-country-radio",
+      "name": "Back Country Radio",
+      "icon": "assets/icons/back-country-radio.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "afrobank-fm",
+      "name": "AfroBank FM",
+      "icon": "assets/icons/afrobank-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "the-chamber-106-6",
+      "name": "The Chamber 106.6",
+      "icon": "assets/icons/the-chamber-106-6.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "vice-city-fm",
+      "name": "Vice City FM",
+      "icon": "assets/icons/vice-city-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "v-rock",
+      "name": "V-Rock",
+      "icon": "assets/icons/v-rock.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "emotion-98-3",
+      "name": "Emotion 98.3",
+      "icon": "assets/icons/emotion-98-3.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "vcrr",
+      "name": "VCRR",
+      "icon": "assets/icons/vcrr.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "honey-fm",
+      "name": "Honey FM",
+      "icon": "assets/icons/honey-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "stockyard-fm",
+      "name": "Stockyard FM",
+      "icon": "assets/icons/stockyard-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "worldwide-fm",
+      "name": "Worldwide FM",
+      "icon": "assets/icons/worldwide-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "circoloco-records-radio",
+      "name": "CircoLoco Records Radio",
+      "icon": "assets/icons/circoloco-records-radio.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "kaleidoscope-fm",
+      "name": "Kaleidoscope FM",
+      "icon": "assets/icons/kaleidoscope-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "radio-la-ola",
+      "name": "Radio La Ola",
+      "icon": "assets/icons/radio-la-ola.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "radio-on-u",
+      "name": "Radio On-U",
+      "icon": "assets/icons/radio-on-u.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "gloriana-blues-radio",
+      "name": "Gloriana Blues Radio",
+      "icon": "assets/icons/gloriana-blues-radio.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "leonida-jazz-radio",
+      "name": "Leonida Jazz Radio",
+      "icon": "assets/icons/leonida-jazz-radio.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "symphony-fm",
+      "name": "Symphony FM",
+      "icon": "assets/icons/symphony-fm.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "the-vault-radio",
+      "name": "The Vault Radio",
+      "icon": "assets/icons/the-vault-radio.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "wktt",
+      "name": "WKTT",
+      "icon": "assets/icons/wktt.png",
+      "spotify_url": ""
+    },
+    {
+      "id": "the-wipe",
+      "name": "The Wipe",
+      "icon": "assets/icons/the-wipe.png",
+      "spotify_url": ""
+    }
+  ]
+}
